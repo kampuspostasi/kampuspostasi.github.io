@@ -15,8 +15,8 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-03T20:22:29.217069+00:00",
-  "added": "2026-12-03T20:22:54.835528+00:00",
+  "published": "2026-12-04T05:25:16.767179+00:00",
+  "added": "2026-12-04T05:25:50.305563+00:00",
   "ai": false
  },
  {
@@ -155,6 +155,29 @@
   "raw_title": "T.C. SON RAKAMINA GÖRE KYK ÖDEME TAKVİMİ | Aralık Ayı KYK Bursu Ne Zaman Ödenecek 2026?",
   "published": "2026-12-03T12:32:28+00:00",
   "added": "2026-12-03T15:13:50.803615+00:00",
+  "ai": false
+ },
+ {
+  "slug": "anadolu-vakfi-burs-sonuclari-ve-kazananlar-listesi-2026-2027",
+  "title": "Anadolu Vakfı burs sonuçları ve kazananlar listesi 2026-2027",
+  "summary": "Anadolu Vakfının 2026-2027 eğitim öğretim yılı burs sonuçları için aralık ayının ilk haftası işaret ediliyor. Üniversite öğrencileri başvuru sonuçlarını vakfın çevrim içi sistemi üzerinden öğrenebilecek.",
+  "body": [
+   "İlk kez burs almaya hak kazanan öğrencilerin ödemeleri Ocak 2027'de başlayacak. Anadolu Vakfının 1-30 Eylül 2026 tarihleri arasında aldığı burs başvurularının ardından başlayan değerlendirme sürecinde sonuçların duyurulması bekleniyor.",
+   "Akademik başarı, ekonomik durum ve mülakat değerlendirmelerine göre belirlenen bursiyerler, gerekli belgeleri tamamladıktan sonra karşılıksız eğitim desteğinden yararlanabilecek. Anadolu Vakfının resmî internet sitesindeki genel sonuç takvimine göre burs başvuru sonuçları aralık ayının ilk haftasında duyuruluyor.",
+   "Bu takvim doğrultusunda 2026-2027 eğitim öğretim yılı sonuçlarının 1-7 Aralık 2026 tarihleri arasında açıklanması bekleniyor. 3 Aralık 2026 itibarıyla sonuçların yayımlandığına ilişkin genel bir duyuru yapılmadı.",
+   "Vakfın ödeme koşullarına ilişkin açıklamasında ise sonuçlar için aralık ayının ortasına da atıfta bulunuluyor. Bu nedenle 7 Aralık kesin sonuç tarihi olarak değerlendirilmemeli.",
+   "Anadolu Vakfı burs sonuçları sorgulama ekranı 2026-2027. Üniversite öğrencileri burs başvuru sonuçlarını Anadolu Vakfının resmî internet adresi olan www.anadoluvakfi.org.tr üzerinden öğrenebilecek.",
+   "Adayların internet sitesindeki Burs Başvuru Sonuçları bölümünü açarak başvuru sırasında oluşturdukları hesapla sisteme giriş yapmaları gerekiyor. Şifresini hatırlamayan öğrenciler, giriş ekranındaki şifre yenileme seçeneğini kullanabilecek."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs"
+  ],
+  "source": "Milli Gazete",
+  "source_url": "https://www.milligazete.com.tr/anadolu-vakfi-burs-sonuclari-ve-kazananlar-listesi-2026-2027-aylik-burs-miktari-sorgulama-ekrani-ve-odeme-kosullari",
+  "raw_title": "Anadolu Vakfı burs sonuçları ve kazananlar listesi 2026-2027! Aylık burs miktarı, sorgulama ekranı ve ödeme koşulları",
+  "published": "2026-12-03T12:21:00+00:00",
+  "added": "2026-12-04T05:25:50.305563+00:00",
   "ai": false
  },
  {
@@ -422,7 +445,7 @@
    "Yeni Parti Sözcüsü Salih Uzun, partisinin Merkez Yönetim Kurulu (MYK) toplantısının ardından düzenlediği basın toplantısında ODTÜ yönetimini eleştirdi. Uzun, \"ODTÜ Rektörü'nün yaptığı açıklama tam bir akıl tutulmasıdır.",
    "Üniversitelerin akademik özerkliğinin önemine dikkat çeken Uzun, rektörlerin atanma biçimini de eleştirerek üniversite yönetimlerinin siyasi etkiden bağımsız olması gerektiğini savundu. Türkiye'deki iki üniversitenin aynı gün VUB ile iş birliklerini askıya alması, İmamoğlu'nun diplomasına ilişkin tartışmalara yeni bir boyut kazandırdı."
   ],
-  "category": "Üniversiteler",
+  "category": "Yurt Dışı",
   "tags": [
    "erasmus",
    "yurt-dışı"
@@ -914,7 +937,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/ogrencilerini-aydinlatiyorlar-43395586",
   "raw_title": "Öğrencilerini aydınlatıyorlar",
   "published": "2026-11-30T04:00:00+00:00",
-  "added": "2026-12-03T20:22:54.835528+00:00",
+  "added": "2026-12-04T05:25:50.305563+00:00",
   "ai": false
  },
  {
@@ -2208,30 +2231,6 @@
   "raw_title": "VGM üniversite başvuru sonuçları açıklandı... VGM yükseköğrenim bursları ne zaman yatacak?",
   "published": "2026-11-24T10:17:59+00:00",
   "added": "2026-11-30T01:42:53.078713+00:00",
-  "ai": false
- },
- {
-  "slug": "vgm-bursu-guncel-tutarlari-ve-detaylari-sonuclari-aciklanan-2026-2027",
-  "title": "VGM bursu güncel tutarları ve detayları Sonuçları açıklanan 2026-2027 yükseköğrenim bursu aylık kaç TL",
-  "summary": "Vakıflar Genel Müdürlüğü (VGM), 2026-2027 eğitim yılında ön lisans ve lisans öğrencilerine aylık 4.000 TL burs veriyor. İlkokul, ortaokul ve lise öğrencilerine verilen eğitim yardımı ise aylık 1.750 TL.",
-  "body": [
-   "VGM'nin burs sayfasındaki bilgiye göre yükseköğrenim burs sonuçları 23 Kasım 2026'da açıklandı ve sorguya açıldı. VGM'nin bu yıl için ilan ettiği tutarlar iki ayrı kalemden oluşuyor.",
-   "Üniversitede ön lisans ya da lisans okuyan öğrencilere verilen yükseköğrenim bursu aylık 4.000,00 TL. İlkokul, ortaokul ve lise öğrencilerine verilen ortaöğrenim eğitim yardımı aylık 1.750,00 TL.",
-   "Tutarlar Genel Müdürlüğün vgm.gov.tr adresindeki \"Burs Başvuruları\" sayfasında yer alıyor. Yükseköğrenim sonuçları 23 Kasım 2026'da açıklandı.",
-   "VGM'nin aynı gün yayımladığı duyuruda, 22-31 Ekim 2026 tarihleri arasında alınan başvuruların değerlendirmesinin tamamlandığı bildirildi. İlkokul, ortaokul ve lise öğrencilerinin 6-20 Ekim 2026'da yaptığı başvuruların sonuçları ise 11 Kasım 2026'da açıklanmıştı.",
-   "Her iki kademede de başvurular yalnız internet üzerinden, vgm.gov.tr adresinden alındı. Sonuçlar VGM'nin burs sistemindeki (burs.vgm.gov.tr) sonuç sorgulama ekranlarından öğreniliyor.",
-   "Yükseköğrenim ve ortaöğrenim için ayrı sorgu sayfası var; ikisine de vgm.gov.tr'deki burs sayfasından ulaşılıyor. Başvuru sahibi hangi kademeden başvurduysa sonucuna o sayfadan bakıyor."
-  ],
-  "category": "Burslar",
-  "tags": [
-   "burs",
-   "vgm"
-  ],
-  "source": "Haberler",
-  "source_url": "https://www.haberler.com/haber/vgm-bursu-ne-kadar-sonuclari-aciklanan-2026-2027-20455632-haberi/",
-  "raw_title": "VGM bursu ne kadar? Sonuçları açıklanan 2026-2027 yükseköğrenim bursu aylık kaç TL?",
-  "published": "2026-11-24T03:18:56+00:00",
-  "added": "2026-12-03T20:22:54.835528+00:00",
   "ai": false
  },
  {
@@ -3824,7 +3823,7 @@
   "source_url": "https://www.cnnturk.com/egitim/ata-aof-vize-sinavi-saat-kacta-baslayacak-kacta-bitecek-ata-aof-guz-donemi-vize-sinavi-oturum-saatleri-3494724",
   "raw_title": "ATA AÖF vize sınavı saat kaçta başlayacak, kaçta bitecek? ATA AÖF güz dönemi vize sınavı oturum saatleri",
   "published": "2026-11-18T15:02:00+00:00",
-  "added": "2026-12-03T20:22:54.835528+00:00",
+  "added": "2026-12-04T05:25:50.305563+00:00",
   "ai": false
  },
  {
