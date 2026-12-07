@@ -15,8 +15,8 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-06T22:52:25.748408+00:00",
-  "added": "2026-12-06T22:52:50.348937+00:00",
+  "published": "2026-12-07T01:37:58.747005+00:00",
+  "added": "2026-12-07T01:38:28.978242+00:00",
   "ai": false
  },
  {
@@ -236,7 +236,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-06T22:52:50.348937+00:00",
+  "added": "2026-12-07T01:38:28.978242+00:00",
   "ai": false
  },
  {
@@ -648,6 +648,31 @@
   "raw_title": "ChatGPT'ye Üniversite Başvurularını Kolaylaştıran Yeni Özellik Geldi",
   "published": "2026-12-03T11:45:40+00:00",
   "added": "2026-12-03T15:13:50.803615+00:00",
+  "ai": false
+ },
+ {
+  "slug": "anadolu-vakfi-bursuna-basvuru-sartlari",
+  "title": "Anadolu Vakfı bursuna başvuru şartları",
+  "summary": "Vakfın belirlediği eğitim, vatandaşlık ve ekonomik koşulların karşılanması gerekiyor. Başvuruların değerlendirilmesinde akademik başarı ve maddi ihtiyaç birlikte ele alınıyor.",
+  "body": [
+   "Burs desteğinden yararlanmak isteyen öğrenciler için yalnızca üniversiteye kayıtlı olmak yeterli değil. Mülakat aşaması da adayların bursiyer olarak seçilmesinde etkili oluyor.",
+   "Anadolu Vakfı'nın burs programı, yurt içinde lisans eğitimi alan öğrencilere yönelik yürütülüyor. Başvuru yapacak adayların Türkiye Cumhuriyeti vatandaşı olması, maddi desteğe ihtiyaç duyması ve akademik başarı göstermesi gerekiyor.",
+   "Eğitim kurumuna ilişkin koşullarda ise devlet üniversitelerinde veya vakıf üniversitelerinin yüzde 100 burslu lisans programlarında tam zamanlı kayıtlı olma şartı bulunuyor. Bu kapsamda yalnızca yükseköğretim kurumuna kayıtlı olmak yeterli görülmüyor; öğrencinin programının ve burs durumunun da belirtilen koşulları karşılaması gerekiyor.",
+   "Yurt dışında okuyan öğrenciler ile yüksek lisans programında eğitim alan adaylar vakfın açıkladığı burs kapsamına dahil edilmiyor. Programın lisans öğrencilerine yönelik olması nedeniyle başvuru öncesinde eğitim düzeyinin kontrol edilmesi gerekiyor.",
+   "Anadolu Vakfı'nın bilgilendirmesine göre lisans programlarında okuyan farklı sınıf seviyelerindeki adaylar başvuru yapabiliyor. Hazırlık sınıfında okuyacak öğrenciler de başvuru sürecinden yararlanabiliyor.",
+   "Vakfın değerlendirme yaklaşımında hazırlık ve birinci sınıf öğrencilerine öncelik veriliyor. Bununla birlikte ara sınıflarda eğitim gören öğrencilerin de başvuru yapabilmesi mümkün."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "yurt-dışı",
+   "yüksek-lisans"
+  ],
+  "source": "https://www.vanhaber.tr/",
+  "source_url": "https://www.vanhaber.tr/anadolu-vakfi-bursuna-kimler-basvurabilir-basvuru-sartlari-neler-burs-hangi-ogrencilere-veriliyor",
+  "raw_title": "Anadolu Vakfı bursuna kimler başvurabilir? Başvuru şartları neler? Burs hangi öğrencilere veriliyor?",
+  "published": "2026-12-03T11:15:00+00:00",
+  "added": "2026-12-07T01:38:28.978242+00:00",
   "ai": false
  },
  {
@@ -1488,7 +1513,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/ogrencilerini-aydinlatiyorlar-43395586",
   "raw_title": "Öğrencilerini aydınlatıyorlar",
   "published": "2026-11-30T04:00:00+00:00",
-  "added": "2026-12-06T22:52:50.348937+00:00",
+  "added": "2026-12-07T01:38:28.978242+00:00",
   "ai": false
  },
  {
@@ -4374,7 +4399,7 @@
   "source_url": "https://www.cnnturk.com/egitim/ata-aof-vize-sinavi-saat-kacta-baslayacak-kacta-bitecek-ata-aof-guz-donemi-vize-sinavi-oturum-saatleri-3494724",
   "raw_title": "ATA AÖF vize sınavı saat kaçta başlayacak, kaçta bitecek? ATA AÖF güz dönemi vize sınavı oturum saatleri",
   "published": "2026-11-18T15:02:00+00:00",
-  "added": "2026-12-06T22:52:50.348937+00:00",
+  "added": "2026-12-07T01:38:28.978242+00:00",
   "ai": false
  },
  {
