@@ -14,8 +14,8 @@
   "source": "YÖK",
   "source_url": "https://www.yok.gov.tr/tr/announcements/02-kasim-2026-tarihli-sozlesmeli-bilisim-personeli-ilani-sozlu-sinav-tarihleri-V3gFS",
   "raw_title": "02 Kasım 2026 tarihli Sözleşmeli Bilişim Personeli İlanı Sözlü Sınav Tarihleri",
-  "published": "2026-12-08T05:18:48.765702+00:00",
-  "added": "2026-12-08T05:19:19.404736+00:00",
+  "published": "2026-12-08T06:36:22.141571+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
   "ai": false
  },
  {
@@ -34,8 +34,50 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-08T05:18:48.765702+00:00",
-  "added": "2026-12-08T05:19:19.404736+00:00",
+  "published": "2026-12-08T06:36:22.141571+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
+  "ai": false
+ },
+ {
+  "slug": "sivas-ta-ilahiyat-ogrencilerine-staj-egitimi",
+  "title": "Sivas’ta ilahiyat öğrencilerine staj eğitimi",
+  "summary": "Cumhurbaşkanlığı koordinasyonunda yürütülen Ulusal Staj Programı kapsamında, Sivas’ta İlahiyat ve İslami İlimler Fakültelerinde okuyan üniversite öğrencilerine yönelik iş gölgeleme uygulaması tamamlandı.",
+  "body": [
+   "23 Kasım-4 Aralık 2026 tarihleri arasında Sivas İl Müftülüğüne bağlı Kur’an kurslarında düzenlenen uygulamada öğrenciler, kurs öğreticileri eşliğinde mesleki deneyim kazanma fırsatı buldu. Staj sürecini tamamlayan öğrencilere Staj Tamamlama Belgeleri, İl Müftü Yardımcısı Nurcan Solak tarafından takdim edildi.",
+   "Solak, öğrencileri tebrik ederek eğitim hayatlarında başarılar diledi. Sivas İl Müftülüğünün öğrencilere her zaman destek olmaya devam edeceğini ifade etti."
+  ],
+  "category": "Kariyer & Staj",
+  "tags": [
+   "staj"
+  ],
+  "source": "Sivas Ekspres Gazetesi",
+  "source_url": "https://www.sivasekspres.com/haber/sivasta-ilahiyat-ogrencilerine-staj-egitimi-101572.html",
+  "raw_title": "Sivas’ta ilahiyat öğrencilerine staj eğitimi",
+  "published": "2026-12-08T06:16:07+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
+  "ai": false
+ },
+ {
+  "slug": "tubitak-in-gelistirdigi-yerli-buyuk-dil-modeli-bilge-11-aralik-ta-eris",
+  "title": "TÜBİTAK’ın Geliştirdiği Yerli Büyük Dil Modeli “Bilge” 11 Aralık’ta Erişime Açılacak",
+  "summary": "Bilge, TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen, Türkçenin kendine özgü yapısını ve kültürel birikimimizi temel alan bir büyük dil modeli ailesidir.",
+  "body": [
+   "Bilim Genç TÜBİTAK’ın dijital ortamda ücretsiz popüler bilim yayınıdır. Türkiye’nin yapay zekâ alanındaki bilgi birikimi ve mühendislik kabiliyetinin bir ürünü olan Bilge, 11 Aralık saat 12.00’de erişime açılacak.",
+   "Bilge, Türkçeyi yalnızca bir cevap verme dili olarak değil, düşünme ve anlamlandırma dili olarak merkeze alıyor. Türkçenin sondan eklemeli yapısını, anlam katmanlarını ve kültürel bağlamını dikkate alarak yerel deyim ve referansları daha doğru yorumlamayı hedefliyor.",
+   "TÜBİTAK BİLGEM'in paylaştığı değerlendirme sonuçlarına göre Bilge’nin çeviri modeli, İngilizceden Türkçeye genel çeviri testinde karşılaştırılan öncü büyük dil modelleri arasında ilk sırada yer alıyor. Kültürel çeviri testinde ise diğer büyük dil modellerine kıyasla yaklaşık %21–%40 daha yüksek puan alıyor.",
+   "Türkçe işlemleri daha hızlı, verimli ve düşük enerji tüketimiyle gerçekleştirebilen model ailesi, kurumlara yerel ihtiyaçlara uygun bir yapay zekâ altyapısı sunuyor. Ulusal verilerin ülke içinde işlenmesine ve depolanmasına olanak sağlayarak dijital egemenliğe ve dışa bağımlılığın azaltılmasına katkıda bulunuyor.",
+   "TÜBİTAK BİLGEM mühendislerinin bilgi birikimiyle geliştirilen Bilge, Türkiye'nin yapay zekâ alanındaki araştırma ve mühendislik kapasitesini de yansıtıyor. Bilge, Türkçeyi ve kullanım özelliklerini merkeze alan çok aşamalı bir geliştirme süreciyle oluşturuldu.",
+   "İlk olarak Türkçe kaynaklardan yaklaşık 1 trilyon kelimelik bir veri havuzu derlendi. Bu havuzdan yüksek kaliteli 250 milyar token seçilerek eğitim verisi oluşturuldu."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "tübitak"
+  ],
+  "source": "TÜBİTAK Bilim Genç",
+  "source_url": "https://bilimgenc.tubitak.gov.tr/makale/tubitakin-gelistirdigi-yerli-buyuk-dil-modeli-bilge-11-aralikta-erisime-acilacak",
+  "raw_title": "TÜBİTAK’ın Geliştirdiği Yerli Büyük Dil Modeli “Bilge” 11 Aralık’ta Erişime Açılacak",
+  "published": "2026-12-08T06:05:32+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
   "ai": false
  },
  {
@@ -127,7 +169,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/turk-dunyasinda-ortak-yuksekogretim-icin-dort-oneri-43405104",
   "raw_title": "Türk dünyasında ortak yükseköğretim için dört öneri",
   "published": "2026-12-07T13:11:49+00:00",
-  "added": "2026-12-08T05:19:19.404736+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
   "ai": false
  },
  {
@@ -453,7 +495,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-08T05:19:19.404736+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
   "ai": false
  },
  {
@@ -1730,7 +1772,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/ogrencilerini-aydinlatiyorlar-43395586",
   "raw_title": "Öğrencilerini aydınlatıyorlar",
   "published": "2026-11-30T04:00:00+00:00",
-  "added": "2026-12-08T05:19:19.404736+00:00",
+  "added": "2026-12-08T06:36:47.836607+00:00",
   "ai": false
  },
  {
