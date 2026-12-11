@@ -14,8 +14,8 @@
   "source": "YÖK",
   "source_url": "https://www.yok.gov.tr/tr/announcements/02-kasim-2026-tarihli-sozlesmeli-bilisim-personeli-ilani-sozlu-sinav-tarihleri-V3gFS",
   "raw_title": "2 Kasım 2026 tarihli Sözleşmeli Bilişim Personeli İlanı Sözlü Sınav Tarihleri",
-  "published": "2026-12-11T09:55:25.494126+00:00",
-  "added": "2026-12-11T09:56:04.208813+00:00",
+  "published": "2026-12-11T21:09:09.525941+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
   "ai": false
  },
  {
@@ -34,8 +34,74 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-11T09:55:25.494126+00:00",
-  "added": "2026-12-11T09:56:04.208813+00:00",
+  "published": "2026-12-11T21:09:09.525941+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
+  "ai": false
+ },
+ {
+  "slug": "400-euro-veriliyor-universite-ogrencilerine-karsiliksiz-burs",
+  "title": "400 Euro veriliyor: Üniversite öğrencilerine karşılıksız burs",
+  "summary": "Almanya merkezli faaliyet gösteren Diyanet İşleri Türk İslam Birliği (DİTİB), Türkiye'de yükseköğrenim gören öğrencilere yönelik başlattığı karşılıksız 400 Euro öğrenim yardımı ile binlerce üniversitelinin bütçesine doğrudan destek olmayı kendisine hedef haline getiriyor.",
+  "body": [
+   "Üniversite eğitimine devam eden öğrencilerin artan eğitim ve yaşam giderlerine katkı sağlamak amacıyla kurum ve vakıfların sunduğu burs programları büyük önem arz ediyor. DİTİB tarafından sağlanan bu yardım, her ay düzenli olarak yatan bir burs programı olmamasına karşın eğitim yılı içerisinde bir defaya mahsus (tek seferlik) olarak verilen 400 Euro tutarında karşılıksız bir eğitim desteğidir.",
+   "Desteğin döviz cinsinden (Euro) verilmesi, özellikle kitap, barınma, ulaşım ve temel ihtiyaçlarını karşılamakta zorlanan öğrenciler için önemli bir mali rahatlama imkanı vermektedir. Türkiye öğrenim yardımı kapsamı oldukça geniştir.",
+   "Ön lisans öğrencileri, Lisans öğrencileri, Yüksek lisans öğrencileri, Doktora öğrencileri bu destek programına başvurabilmektedir. Başvuru Şartları ve Dikkat Edilmesi Gereken Kurallar.",
+   "Burs başvurularının geçerli sayılması ve değerlendirmeye alınabilmesi için DİTİB tarafından belirlenen temel kriterlerin eksiksiz karşılanması gereklidir:. Ödemeler Euro cinsinden yapılacağı için, burs almaya hak kazanan öğrencilerin kendi adlarına açılmış bir Kuveyt Türk Euro hesabına sahip olmaları ve bu hesabın IBAN bilgisini sisteme tanımlamaları istenmektedir.",
+   "Başkasına ait (anne, baba, arkadaş vb.) hesaplara ödeme yapılmamaktadır. 2026-2027 akademik yılı için DİTİB tarafından duyurulan resmi süreç şu şekildedir:.",
+   "15 Kasım 2026 (Başvurular çevrimiçi sistem üzerinden alınmış olup süresi dolmuştur.) Değerlendirme Süreci: 16 Kasım 2026. 15 Aralık 2026 (Başvuru belgeleri ve kriterler komisyon tarafından incelenir.) Sonuçların İlanı: 16 Aralık 2026."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "yüksek-lisans"
+  ],
+  "source": "TRHaber",
+  "source_url": "https://www.trhaber.com.tr/gundem/400-euro-veriliyor-universite-ogrencilerine-karsiliksiz-burs-h1000778.html",
+  "raw_title": "400 Euro veriliyor! Üniversite öğrencilerine karşılıksız burs",
+  "published": "2026-12-11T13:37:00+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
+  "ai": false
+ },
+ {
+  "slug": "kyk-bursunda-ocak-odemesi-6-10-ocak-ta-zamli-tutar-henuz-aciklanmadi",
+  "title": "KYK bursunda ocak ödemesi 6-10 Ocak'ta, zamlı tutar henüz açıklanmadı",
+  "summary": "Gençlik ve Spor Bakanlığı (GSB) Kredi ve Yurtlar Genel Müdürlüğü tarafından yürütülen burs, öğrenim kredisi ve yurt süreçleri e-Devlet kapısı üzerinden takip ediliyor. Başvuruda bulunan öğrencilerin beyan ettiği ekonomik, sosyal ve akademik bilgiler kamu kurumları aracılığıyla doğrulanıyor.",
+  "body": [
+   "Sonuçların ilan edilmesinin ardından burs veya öğrenim kredisi hakkı kazanan öğrencilerin, belirtilen süre içinde e-Devlet üzerinden taahhütname onayını tamamlaması gerekiyor. Ödemeler, öğrencilerin T.C. kimlik numaralarının son hanesine göre belirlenen günlerde Ziraat Bankası hesaplarına yatırılıyor."
+  ],
+  "category": "KYK & Yurtlar",
+  "tags": [
+   "kyk",
+   "burs"
+  ],
+  "source": "Kocaeli Denge",
+  "source_url": "https://www.kocaelidenge.com/haber/29318643/kyk-bursunda-ocak-odemesi-6-10-ocakta-zamli-tutar-henuz-aciklanmadi",
+  "raw_title": "KYK bursunda ocak ödemesi 6-10 Ocak'ta, zamlı tutar henüz açıklanmadı",
+  "published": "2026-12-11T13:12:00+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
+  "ai": false
+ },
+ {
+  "slug": "yok-baskani-sehirlerinizi-taniyin",
+  "title": "YÖK Başkanı: ‘Şehirlerinizi tanıyın’",
+  "summary": "Yükseköğretim Kurulu (YÖK) Başkanı Erol Özvar, Bölgesel Kalkınma Odaklı İhtisaslaşma Programı Toplantısı’nda yaptığı konuşmada üniversitelere şehirlerinizi tanıyın çağrısında bulunarak, “Üniversiteler bölge halkıyla, tarım, hayvancılık ve sulama gibi alanlarda çalışanlarla bir araya gelerek onların sorunlarını doğrudan dinlemeli.",
+  "body": [
+   "Sahadan elde edilen bilgiler proje çalışmalarına temel oluşturmalı” dedi. Kütahya Dumlupınar Üniversitesi’nin ev sahipliğinde düzenlenen Bölgesel Kalkınma Odaklı İhtisaslaşma Programı Toplantısı’na katılan YÖK Başkanı Erol Özvar, üniversitelerin bölgesel kalkınmadaki rolüne ilişkin değerlendirmeler yaptı.",
+   "Bölgenin iktisadi, sosyal ve ekonomik sorunlarının yanı sıra iyileştirmeye açık yönlerinin de iyi anlaşılması gerekiyor. Üniversitelerin bölge halkıyla, tarım, hayvancılık ve sulama gibi alanlarda çalışanlarla bir araya gelerek onların sorunlarını doğrudan dinlemesi lazım.",
+   "Bölgenin sorunları doğru tespit edilmeden ve yerel paydaşlarla çözüm odaklı iş birliği geliştirilmeden bölgesel kalkınma hedeflerine tam anlamıyla ulaşılamaz. Bölgesel kalkınma için mutlaka büyük ölçekli projeler geliştirilmesi de gerekmez.",
+   "Küçük sorunların çözümüne yönelik projeleri bölge insanının ve şehirlerin yaşamına önemli katkılar sunabilir. Üniversitelerin faaliyetlerini kendi kampüsünün, sınıflarının ve laboratuvarlarının sınırları içinde sürdürebileceği bir dönem artık geride kaldı.",
+   "Bu kapsamda, Bölgesel Kalkınma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı’nda yer alan üniversitelerin çalışmalarını daha yakından takip edeceğiz. Üniversitelerden hem ihtisaslaşma hem de topluma katkı bakımından bugüne kadar gerçekleştirdikleri çalışmaları daha ileriye taşımalarını bekliyoruz.",
+   "Toplantıya ev sahipliği yapan Kütahya Dumlupınar Üniversitesi, Bölgesel Kalkınma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı’na çini ve seramik alanıyla katıldı. Üniversitenin katkılarıyla çini ve seramik alanındaki bilimsel çalışmaların artacağına inanıyorum."
+  ],
+  "category": "Üniversiteler",
+  "tags": [
+   "yök"
+  ],
+  "source": "Hürriyet",
+  "source_url": "https://www.hurriyet.com.tr/egitim/yok-baskani-sehirlerinizi-taniyin-43410412",
+  "raw_title": "YÖK Başkanı: ‘Şehirlerinizi tanıyın’",
+  "published": "2026-12-11T10:13:24+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
   "ai": false
  },
  {
@@ -120,6 +186,24 @@
   "raw_title": "Türk-Kazak Üniversitesi'ne atamalar",
   "published": "2026-12-11T07:40:24+00:00",
   "added": "2026-12-11T08:09:56.264702+00:00",
+  "ai": false
+ },
+ {
+  "slug": "2026-dus-2-donem-tercih-islemleri",
+  "title": "2026 DUS 2. dönem tercih işlemleri",
+  "summary": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından yayımlanan duyuruyla birlikte ilgili sınav ve yerleştirme takvimindeki güncel uygulama adımları netleşti. Adaylar, T.C. kimlik numaraları ve şifreleriyle ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) veya Sonuç Açıklama Sistemi (sonuc.osym.gov.tr) üzerinden işlemlerini doğrudan yapabiliyor.",
+  "body": [
+   "Başvuru tarihleri, sınav giriş belgeleri ve kılavuzda yer alan kuralların hak kaybı yaşanmaması için resmî duyuru metninden dikkatle takip edilmesi öneriliyor. Sürece ilişkin tüm güncellemeler ÖSYM'nin resmî internet sayfası üzerinden adayların bilgisine sunuluyor."
+  ],
+  "category": "Sınavlar",
+  "tags": [
+   "ösym"
+  ],
+  "source": "osym.gov.tr",
+  "source_url": "https://dokuman.osym.gov.tr/web//2026/12/tercih-kilavuzu-o53yj2-09141628.pdf",
+  "raw_title": "2026 dus 2. dönem tercih işlemleri",
+  "published": "2026-12-11T07:14:17+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
   "ai": false
  },
  {
@@ -769,6 +853,28 @@
   "ai": false
  },
  {
+  "slug": "astronomy-data-analysis-winter-school-tbae-astroda-27-temel-bilimler-a",
+  "title": "Astronomy Data Analysis Winter School (TBAE AstroDA’27) - Temel Bilimler Araştırma Enstitüsü",
+  "summary": "The school aims to provide participants with the scientiﬁc concepts, observational techniques, statistical methods, and computational tools required to analyse and scientiﬁcally interpret modern astronomical data.",
+  "body": [
+   "It is designed for students aspiring to pursue research in astronomy, as well as early-career and established researchers seeking to develop and strengthen their data analysis skills. The programme will combine introductory lectures with hands-on sessions involving the analysis of publicly available data from major astronomical observatories and surveys, including JWST, TESS, and Gaia.",
+   "The school will also feature invited talks highlighting recent research developments and emerging topics in related ﬁelds. While the school is open to everyone, M.Sc. & Ph.",
+   "D. students, and post-doctoral researches in related fields are strongly encouraged to apply and will be given priority for the face to face (F2F) participation. Doğa Veske (Middle East Technical University).",
+   "Neil Brandt (The Pennsylvania State University). Please carefully read application requirements and information on the TBAE AstroDA’27 Winter School provided below:.",
+   "If the issue persists after these steps, please fill the application form and send it to tbae.iletisim@tubitak.gov.tr together with other related documents (such as transcript) . Please use “TBAE AstroDA’27 Application Form – <Your Full Name>” as a mail subject."
+  ],
+  "category": "Üniversiteler",
+  "tags": [
+   "yüksek-lisans"
+  ],
+  "source": "Temel Bilimler Araştırma Enstitüsü",
+  "source_url": "https://tbae.tubitak.gov.tr/astronomy-data-analysis-school/",
+  "raw_title": "Astronomy Data Analysis Winter School (TBAE AstroDA’27) - Temel Bilimler Araştırma Enstitüsü",
+  "published": "2026-12-08T06:40:18+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
+  "ai": false
+ },
+ {
   "slug": "sivas-ta-ilahiyat-ogrencilerine-staj-egitimi",
   "title": "Sivas’ta ilahiyat öğrencilerine staj eğitimi",
   "summary": "Cumhurbaşkanlığı koordinasyonunda yürütülen Ulusal Staj Programı kapsamında, Sivas’ta İlahiyat ve İslami İlimler Fakültelerinde okuyan üniversite öğrencilerine yönelik iş gölgeleme uygulaması tamamlandı.",
@@ -899,7 +1005,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/turk-dunyasinda-ortak-yuksekogretim-icin-dort-oneri-43405104",
   "raw_title": "Türk dünyasında ortak yükseköğretim için dört öneri",
   "published": "2026-12-07T13:11:49+00:00",
-  "added": "2026-12-11T09:56:04.208813+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
   "ai": false
  },
  {
@@ -1225,7 +1331,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-11T09:56:04.208813+00:00",
+  "added": "2026-12-11T21:09:37.080535+00:00",
   "ai": false
  },
  {
@@ -2504,29 +2610,6 @@
   "raw_title": "Bursa 2027 üniversite öğrencileri ulaşım abonman ve burs kartı başvurusu",
   "published": "2026-11-30T07:19:00+00:00",
   "added": "2026-11-30T15:54:27.370425+00:00",
-  "ai": false
- },
- {
-  "slug": "ogrencilerini-aydinlatiyorlar",
-  "title": "Öğrencilerini aydınlatıyorlar",
-  "summary": "Yıllar sonra yolları yine İzmir’de kesişti ve 2014’de evlendiler. Şimdi ikisi de okullarında öğrencilerinin yolunu eğitimin ışığıyla aydınlatırken bir yandan da kendi çocuklarını yetiştiriyorlar.",
-  "body": [
-   "Emel ve Selim Gölge, İzmir’deki Âşık Veysel Görme Engelliler Okulu’ndan mezun olduktan sonra üniversite eğitimi için farklı okullara yöneldiler. Sabah oğullarını okula hazırlıyor, kahvaltı ve ödevlerin ardından kendi dersleri için hazırlanıyorlar.",
-   "Öğle saatlerinde evden çıkıp farklı okullara gidiyor, biri Türkçe, diğeri sosyal bilgiler dersine giriyor. Akşam eve döndüklerinde ise sofrada günün hikâyeleri paylaşılıyor, oğulları Yankı ile birlikte kitap okunuyor.",
-   "İzmir’de yaşayan görme engelli öğretmenler Emel ve Selim Gölge’nin hayatı, okulda da evde de çocukların arasında geçiyor. Hafta sonları ise çoğu zaman ilkokul ikinci sınıfa giden oğullarının satranç turnuvalarına eşlik ediyorlar.",
-   "Emel Gölge, Cemil Meriç Ortaokulu’nda Türkçe; Selim Gölge ise Şehit Egemen Öztürk Ortaokulu’nda sosyal bilgiler öğretmeni. Yıllardır sınıflarında öğrencilerinin hayatına dokunan çiftin yolları, tanışıp evlenmeye karar vermelerinden çok önce aynı okulda kesişmişti.",
-   "Emel ve Selim Gölge, İzmir Bornova’daki Âşık Veysel Görme Engelliler Okulu’nda farklı sınıflarda okudu ve yolları, yıllar sonra İzmir’de yeniden birleşti. 2014 yılında evlenen çift, birbirlerine hayat arkadaşının ötesinde güçlü bir dayanak oldular.",
-   "Selim Gölge, “Okulda yaşadıklarını seni çok iyi anlayan biriyle paylaşabiliyorsun. Bir öğrenciyle ilgili hazırlık yaparken evde fikir alabileceğin birinin olması güzel” diyor."
-  ],
-  "category": "Kariyer & Staj",
-  "tags": [
-   "mezun"
-  ],
-  "source": "Hürriyet",
-  "source_url": "https://www.hurriyet.com.tr/egitim/ogrencilerini-aydinlatiyorlar-43395586",
-  "raw_title": "Öğrencilerini aydınlatıyorlar",
-  "published": "2026-11-30T04:00:00+00:00",
-  "added": "2026-12-11T09:56:04.208813+00:00",
   "ai": false
  },
  {
