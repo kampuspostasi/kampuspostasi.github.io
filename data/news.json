@@ -14,8 +14,8 @@
   "source": "YÖK",
   "source_url": "https://www.yok.gov.tr/tr/announcements/02-kasim-2026-tarihli-sozlesmeli-bilisim-personeli-ilani-sozlu-sinav-tarihleri-V3gFS",
   "raw_title": "2 Kasım 2026 tarihli Sözleşmeli Bilişim Personeli İlanı Sözlü Sınav Tarihleri",
-  "published": "2026-12-13T06:33:44.167711+00:00",
-  "added": "2026-12-13T06:34:18.460834+00:00",
+  "published": "2026-12-13T08:18:29.745653+00:00",
+  "added": "2026-12-13T08:18:52.259526+00:00",
   "ai": false
  },
  {
@@ -34,8 +34,8 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-13T06:33:44.167711+00:00",
-  "added": "2026-12-13T06:34:18.460834+00:00",
+  "published": "2026-12-13T08:18:29.745653+00:00",
+  "added": "2026-12-13T08:18:52.259526+00:00",
   "ai": false
  },
  {
@@ -149,7 +149,7 @@
   "source_url": "https://www.cnnturk.com/egitim/yurt-disi-ogretmenlik-sinavi-mebbis-giris-2026-yurt-disinda-gorevlendirilecek-ogretmenlik-sinavi-basvurulari-ne-zaman-432-ogretmen-ve-3505921",
   "raw_title": "YURT DIŞI ÖĞRETMENLİK SINAVI MEBBİS GİRİŞ 2026 | Yurt dışında görevlendirilecek öğretmenlik sınavı başvuruları ne zaman? 432 öğretmen ve 30 okutman görevlisi kontenjan dağılımı!",
   "published": "2026-12-12T08:53:00+00:00",
-  "added": "2026-12-13T06:34:18.460834+00:00",
+  "added": "2026-12-13T08:18:52.259526+00:00",
   "ai": false
  },
  {
@@ -659,6 +659,29 @@
   "ai": false
  },
  {
+  "slug": "siirt-vakfi-ankara-subesinden-ogrencilere-burs-destegi",
+  "title": "Siirt Vakfı Ankara Şubesinden Öğrencilere Burs Desteği",
+  "summary": "Siirt Vakfı Ankara Şubesi, 2026-2027 eğitim-öğretim yılında Ankara’daki devlet üniversitelerine yerleşen ihtiyaç sahibi Siirtli öğrencilere burs verecek. Siirt Vakfı Ankara Şubesi, yeni eğitim-öğretim döneminde üniversite öğrencilerine yönelik burs desteği başlattı.",
+  "body": [
+   "Vakıf tarafından yapılan duyuruya göre, Ankara’daki devlet üniversitelerine 2026-2027 eğitim-öğretim yılında yerleşen ihtiyaç sahibi Siirtli öğrencilere burs sağlanacak. Başvuru şartları Burs programından yararlanmak isteyen öğrencilerde şu şartlar aranıyor:.",
+   "Siirtli olmak ve Siirt’teki bir liseden mezun olmak,. Ankara’daki bir devlet üniversitesinde öğrenci olmak,.",
+   "Hazırlık sınıfı veya 1. sınıfta öğrenim görüyor olmak. Son başvuru tarihi 30 Eylül 2026 olarak açıklandı.",
+   "Vakfın duyurusunda, daha önce Siirt Vakfı’ndan burs alan öğrencilerin yeniden başvuru yapmasına gerek olmadığıda bildirildi. Başvurular Siirt Vakfı Ankara Şubesi’ne Burs başvuruları için öğrencilerin vakıf tarafından paylaşılan başvuru formunu doldurmaları gerekiyor.",
+   "Hacettepe Mahallesi, Yeni Yıldırım Sokak No: 7/1, Altındağ/Ankara Telefon: 0 (312) 320 56 20 E-posta: siirtvakfi06@gmail.com Siirt Vakfı Ankara Şubesi, eğitim hayatına Ankara’da devam edecek ihtiyaç sahibi Siirtli gençlere destek olmayı amaçlıyor."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "mezun"
+  ],
+  "source": "Yeni Siirt Haber",
+  "source_url": "https://yenisiirt.com/siirt-vakfi-ankara-subesinden-ogrencilere-burs-destegi/",
+  "raw_title": "Siirt Vakfı Ankara Şubesinden Öğrencilere Burs Desteği",
+  "published": "2026-12-10T05:28:48+00:00",
+  "added": "2026-12-13T08:18:52.259526+00:00",
+  "ai": false
+ },
+ {
   "slug": "samsun-da-universitelilere-hangi-destekler-sunuluyor",
   "title": "Samsun'da Üniversitelilere Hangi Destekler Sunuluyor",
   "summary": "OMÜ'de 1.649 öğrenciye yemek desteği verilirken, Samsun Üniversitesinde de burs sonuçları açıklandı. Ekle Samsun'da üniversite öğrencilerine yönelik desteklerde ulaşım ve yemek yardımları öne çıkıyor.",
@@ -1162,7 +1185,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/turk-dunyasinda-ortak-yuksekogretim-icin-dort-oneri-43405104",
   "raw_title": "Türk dünyasında ortak yükseköğretim için dört öneri",
   "published": "2026-12-07T13:11:49+00:00",
-  "added": "2026-12-13T06:34:18.460834+00:00",
+  "added": "2026-12-13T08:18:52.259526+00:00",
   "ai": false
  },
  {
@@ -1512,7 +1535,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-13T06:34:18.460834+00:00",
+  "added": "2026-12-13T08:18:52.259526+00:00",
   "ai": false
  },
  {
