@@ -15,8 +15,8 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-17T17:59:37.428511+00:00",
-  "added": "2026-12-17T17:59:59.279464+00:00",
+  "published": "2026-12-17T20:41:47.761289+00:00",
+  "added": "2026-12-17T20:42:17.378612+00:00",
   "ai": false
  },
  {
@@ -770,7 +770,7 @@
   "source_url": "https://www.cnnturk.com/egitim/yurt-disinda-gorevlendirilecek-ogretmenlik-sinavi-basvurulari-ne-zaman-432-ogretmen-ve-30-okutman-gorevlisi-kontenjan-dagilimi-3505921",
   "raw_title": "Yurt dışında görevlendirilecek öğretmenlik sınavı başvuruları ne zaman? 432 öğretmen ve 30 okutman görevlisi kontenjan dağılımı!",
   "published": "2026-12-15T07:50:37+00:00",
-  "added": "2026-12-17T17:59:59.279464+00:00",
+  "added": "2026-12-17T20:42:17.378612+00:00",
   "ai": false
  },
  {
@@ -950,6 +950,31 @@
   "raw_title": "Malatya'da Lise Öğrencileri İçin Dev Kariyer ve Üniversite Tanıtım Festivali",
   "published": "2026-12-14T10:56:57+00:00",
   "added": "2026-12-14T21:19:56.323033+00:00",
+  "ai": false
+ },
+ {
+  "slug": "bursa-da-universite-ve-sanayi-guclerini-birlestiriyor-buu-ile-oyak-ren",
+  "title": "Bursa’da üniversite ve sanayi güçlerini birleştiriyor: BUÜ ile Oyak Renault’dan Ar-Ge hamlesi",
+  "summary": "Bursa Uludağ Üniversitesi (BUÜ) Proje Geliştirme ve Koordinasyon Ofisi ile Oyak Renault iş birliğinde, üniversite-sanayi ortaklığını güçlendirmek ve 2027 yılı Ar-Ge çağrılarına yönelik projeler geliştirmek amacıyla çalıştay tamamlandı.",
+  "body": [
+   "Akademisyenler ile Oyak Renault temsilcilerini bir araya getiren organizasyonda, ulusal ve uluslararası fonlardan yararlanılabilecek ortak proje fikirleri değerlendirildi. Ortak Ar-Ge projeleri için fonlar değerlendirilecek.",
+   "Ferudun Yılmaz, üniversite-sanayi iş birliğini somut sonuçlara dönüştürmek istediklerini belirtti. Ulusal ve uluslararası fonlardan yararlanabilmek için ortak çalışma kültürünün önemine dikkat çeken Yılmaz, üniversitenin kendi kaynaklarının yanı sıra Yükseköğretim Kurulu (YÖK) tarafından desteklenen Araştırma Destek Programı (ADEP) fonlarının da ortak projelerde değerlendirilebileceğini ifade etti.",
+   "Bugün yoğun bir emek sonucunda düzenlenen bu çalıştaydan nitelikli proje fikirlerinin çıkmasını temenni ediyoruz. Birlikte geliştireceğimiz iş birliklerinin Oyak Renault firması, üniversitemiz, Bursa ve Türkiye sanayisi açısından kazanıma dönüşmesini niyaz ediyoruz.",
+   "Oyak Renault’nun saha deneyimi bilimsel altyapıyla buluşacak. Ferda Arı, Bursa’nın sanayi ve otomotiv sektöründeki güçlü konumuna dikkat çekti.",
+   "Oyak Renault’nun saha deneyimi ile üniversitenin bilimsel altyapısını buluşturmanın önemini vurgulayan Arı, çalıştayda yalnızca iş birliği imkânlarının değerlendirilmesini değil, ülkeye katkı sağlayacak somut projelerin geliştirilmesini hedeflediklerini belirtti. Arı, Proje Geliştirme ve Koordinasyon Ofisinin proje fikrinden ürün geliştirmeye ve ticarileşmeye kadar uzanan süreçte akademisyenlere destek vermeye hazır olduğunu kaydetti.",
+   "2027 yılına yönelik proje fikirleri görüşüldü. Ali Rıza Yıldız da üniversite-sanayi iş birliğinin geliştirilmesine yönelik çalıştayın düzenlenmesinde emeği geçenlere teşekkür etti."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "yök",
+   "yurt-dışı"
+  ],
+  "source": "Genç Gazete",
+  "source_url": "https://www.gencgazete.net/bursada-universite-ve-sanayi-guclerini-birlestiriyor-buu-ile-oyak-renaultdan-ar-ge-hamlesi",
+  "raw_title": "Bursa’da üniversite ve sanayi güçlerini birleştiriyor! BUÜ ile Oyak Renault’dan Ar-Ge hamlesi",
+  "published": "2026-12-14T10:53:00+00:00",
+  "added": "2026-12-17T20:42:17.378612+00:00",
   "ai": false
  },
  {
@@ -1175,7 +1200,7 @@
   "source_url": "https://www.trthaber.com/haber/egitim/13-yasindaki-ege-olimpiyatlarda-dunya-birincisi-oldu-kendi-formulunu-gelistirdi-966417.html",
   "raw_title": "13 yaşındaki Ege olimpiyatlarda dünya birincisi oldu, kendi formülünü geliştirdi",
   "published": "2026-12-13T12:28:00+00:00",
-  "added": "2026-12-17T17:59:59.279464+00:00",
+  "added": "2026-12-17T20:42:17.378612+00:00",
   "ai": false
  },
  {
@@ -2426,7 +2451,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/turk-dunyasinda-ortak-yuksekogretim-icin-dort-oneri-43405104",
   "raw_title": "Türk dünyasında ortak yükseköğretim için dört öneri",
   "published": "2026-12-07T13:11:49+00:00",
-  "added": "2026-12-17T17:59:59.279464+00:00",
+  "added": "2026-12-17T20:42:17.378612+00:00",
   "ai": false
  },
  {
@@ -2776,7 +2801,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-17T17:59:59.279464+00:00",
+  "added": "2026-12-17T20:42:17.378612+00:00",
   "ai": false
  },
  {
