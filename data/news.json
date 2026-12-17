@@ -1,5 +1,25 @@
 [
  {
+  "slug": "vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim-yardimi-burs-bas",
+  "title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Tamamlandı",
+  "summary": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Bursları. 06-20 Ekim 2026 tarihleri arasında ilköğretim ve ortaöğretim (ortaokul ve lise) öğrencileri için alınan eğitim yardımı başvurularının değerlendirme işlemlerine başlanmıştır.",
+  "body": [
+   "22-31 Ekim 2026 tarihleri arasında yükseköğrenim öğrencileri için alınan burs başvurularının değerlendirme işlemlerine başlanmıştır. Başvuru değerlendirme işlemleri sonrasında sonuçlar www.vgm.gov.tr adresinden duyurulacak ve başvuru yapan öğrencilerimizin başvuru sonuçları yine internet sitemiz üzerinden sorgulanabilecektir.",
+   "Üniversite öğrencilerine yönelik burs ve eğitim desteği sürecinde başvuru ile değerlendirme takvimi kurumun resmî duyuru ekranı üzerinden yürütülüyor. Adayların başvuru aşamasında öğrenim durumu, başarı şartı ve gelir beyanı bilgilerini eksiksiz ve doğru şekilde girmesi gerekiyor."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "vgm"
+  ],
+  "source": "VGM",
+  "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
+  "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
+  "published": "2026-12-17T17:59:37.428511+00:00",
+  "added": "2026-12-17T17:59:59.279464+00:00",
+  "ai": false
+ },
+ {
   "slug": "suriye-nin-yeniden-insasina-turkiye-den-akademik-destek",
   "title": "Suriye’nin yeniden inşasına Türkiye’den akademik destek",
   "summary": "Türkiye-Suriye Birinci Üniversiteler Forumu iki ülkeden 22 üniversitenin rektörlerinin katılımıyla Gaziantep’te tamamlandı. Yükseköğretim Kurulu Başkanı Özvar: “Türkiye olarak bu süreçte kardeş Suriye halkının yanında olmaya devam edeceğiz”",
@@ -19,26 +39,6 @@
   "source": "YÖK",
   "source_url": "https://www.yok.gov.tr/tr/news/suriyenin-yeniden-insasina-turkiyeden-akademik-destek-2sJhU",
   "raw_title": "Suriye’nin yeniden inşasına Türkiye’den akademik destek",
-  "published": "2026-12-17T15:17:37.240370+00:00",
-  "added": "2026-12-17T15:18:09.370320+00:00",
-  "ai": false
- },
- {
-  "slug": "vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim-yardimi-burs-bas",
-  "title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Tamamlandı",
-  "summary": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Bursları. 06-20 Ekim 2026 tarihleri arasında ilköğretim ve ortaöğretim (ortaokul ve lise) öğrencileri için alınan eğitim yardımı başvurularının değerlendirme işlemlerine başlanmıştır.",
-  "body": [
-   "22-31 Ekim 2026 tarihleri arasında yükseköğrenim öğrencileri için alınan burs başvurularının değerlendirme işlemlerine başlanmıştır. Başvuru değerlendirme işlemleri sonrasında sonuçlar www.vgm.gov.tr adresinden duyurulacak ve başvuru yapan öğrencilerimizin başvuru sonuçları yine internet sitemiz üzerinden sorgulanabilecektir.",
-   "Üniversite öğrencilerine yönelik burs ve eğitim desteği sürecinde başvuru ile değerlendirme takvimi kurumun resmî duyuru ekranı üzerinden yürütülüyor. Adayların başvuru aşamasında öğrenim durumu, başarı şartı ve gelir beyanı bilgilerini eksiksiz ve doğru şekilde girmesi gerekiyor."
-  ],
-  "category": "Burslar",
-  "tags": [
-   "burs",
-   "vgm"
-  ],
-  "source": "VGM",
-  "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
-  "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
   "published": "2026-12-17T15:17:37.240370+00:00",
   "added": "2026-12-17T15:18:09.370320+00:00",
   "ai": false
@@ -770,7 +770,7 @@
   "source_url": "https://www.cnnturk.com/egitim/yurt-disinda-gorevlendirilecek-ogretmenlik-sinavi-basvurulari-ne-zaman-432-ogretmen-ve-30-okutman-gorevlisi-kontenjan-dagilimi-3505921",
   "raw_title": "Yurt dışında görevlendirilecek öğretmenlik sınavı başvuruları ne zaman? 432 öğretmen ve 30 okutman görevlisi kontenjan dağılımı!",
   "published": "2026-12-15T07:50:37+00:00",
-  "added": "2026-12-17T15:18:09.370320+00:00",
+  "added": "2026-12-17T17:59:59.279464+00:00",
   "ai": false
  },
  {
@@ -1175,7 +1175,7 @@
   "source_url": "https://www.trthaber.com/haber/egitim/13-yasindaki-ege-olimpiyatlarda-dunya-birincisi-oldu-kendi-formulunu-gelistirdi-966417.html",
   "raw_title": "13 yaşındaki Ege olimpiyatlarda dünya birincisi oldu, kendi formülünü geliştirdi",
   "published": "2026-12-13T12:28:00+00:00",
-  "added": "2026-12-17T15:18:09.370320+00:00",
+  "added": "2026-12-17T17:59:59.279464+00:00",
   "ai": false
  },
  {
@@ -2426,7 +2426,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/turk-dunyasinda-ortak-yuksekogretim-icin-dort-oneri-43405104",
   "raw_title": "Türk dünyasında ortak yükseköğretim için dört öneri",
   "published": "2026-12-07T13:11:49+00:00",
-  "added": "2026-12-17T15:18:09.370320+00:00",
+  "added": "2026-12-17T17:59:59.279464+00:00",
   "ai": false
  },
  {
@@ -2776,7 +2776,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-17T15:18:09.370320+00:00",
+  "added": "2026-12-17T17:59:59.279464+00:00",
   "ai": false
  },
  {
