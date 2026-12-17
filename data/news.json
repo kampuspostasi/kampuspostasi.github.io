@@ -15,8 +15,163 @@
   "source": "VGM",
   "source_url": "https://www.vgm.gov.tr/duyurular/vakiflar-genel-mudurlugu-2026-2027-egitim-yili-egitim",
   "raw_title": "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
-  "published": "2026-12-17T01:13:27.374295+00:00",
-  "added": "2026-12-17T01:13:56.123440+00:00",
+  "published": "2026-12-17T11:07:34.200614+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "osym-coktu-mu-neden-acilmiyor",
+  "title": "ÖSYM çöktü mü, neden açılmıyor",
+  "summary": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026/3 Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı (ALES) sonuçlarının erişime açılmasının ardından binlerce aday aynı anda sonuç sorgulama ekranına yöneldi.",
+  "body": [
+   "17 Aralık 2026 Perşembe günü 2026/3 ALES sonuçlarının açıklanmasıyla birlikte ÖSYM'nin internet sitesi ve Aday İşlemleri Sistemi'nde (AİS) yoğunluk kaynaklı erişim yavaşlamaları yaşanıyor. Adayların sisteme eş zamanlı giriş yapmaya çalışması, sayfalarda geç yüklenme ve kısa süreli bağlantı sorunlarını beraberinde getirdi.",
+   "Yoğunluğun 2 temel nedeni var Sistemdeki yavaşlamanın arkasında iki önemli gelişme bulunuyor: ALES/3 Sonuç Sorgulama: Sınav puanlarını öğrenmek isteyen adayların T.C. kimlik numaraları ve aday şifreleriyle sonuç ekranına yoğun şekilde giriş yapması. Devam eden KPSS 2026/2 merkezi atama tercih işlemleri nedeniyle Aday İşlemleri Sistemi'ndeki (AİS) aktif kullanıcı sayısının yüksek seyretmesi.",
+   "ÖSYM sistemlerinde kalıcı bir kesinti bulunmuyor; yaşanan aksaklıklar tamamen anlık ziyaretçi trafiğinden kaynaklanıyor. Uzmanlar ve yetkililer, yoğunluk azaldıkça erişim hızının normale döneceğini belirtiyor.",
+   "Erişim sorunu yaşayan adayların kısa bir süre bekledikten sonra tarayıcı önbelleğini temizleyerek veya farklı bir tarayıcı üzerinden yeniden denemeleri öneriliyor."
+  ],
+  "category": "Sınavlar",
+  "tags": [
+   "ösym",
+   "kpss",
+   "ales"
+  ],
+  "source": "Sözcü",
+  "source_url": "https://www.sozcu.com.tr/osym-coktu-mu-neden-acilmiyor-17-aralik-ais-sonuc-ekrani-erisim-sorunu-p390358",
+  "raw_title": "ÖSYM çöktü mü, neden açılmıyor? 17 Aralık AİS sonuç ekranı erişim sorunu",
+  "published": "2026-12-17T07:31:35+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "2026-ales-3-sonuclari-aciklandi-iste-sorgulama-ekrani",
+  "title": "2026-ALES/3 sonuçları açıklandı: İşte sorgulama ekranı",
+  "summary": "Sınava katılan adaylar, sonuç belgelerini ÖSYM Sonuç Açıklama Sistemi üzerinden T.C. kimlik numaraları ve aday şifreleri ile görüntüleyebilecekler ALES SONUÇLARI SORGULAMA EKRANI.",
+  "body": [
+   "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM), 29 Kasım 2026 tarihinde uygulanan 2026 Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı'nın (2026-ALES/3) değerlendirme işlemlerinin tamamlandığını duyurdu. ÖSYM'den yapılan resmi açıklamaya göre adaylar, sınav sonuçlarına 17 Aralık 2026 Perşembe günü saat 10.00 itibarıyla erişebiliyor.",
+   "Başvuru tarihleri, sınav giriş belgeleri ve kılavuzda yer alan kuralların hak kaybı yaşanmaması için resmî duyuru metninden dikkatle takip edilmesi öneriliyor. Sürece ilişkin tüm güncellemeler ÖSYM'nin resmî internet sayfası üzerinden adayların bilgisine sunuluyor."
+  ],
+  "category": "Sınavlar",
+  "tags": [
+   "ösym",
+   "ales",
+   "yüksek-lisans"
+  ],
+  "source": "Sözcü",
+  "source_url": "https://www.sozcu.com.tr/2026-ales-3-sonuclari-aciklandi-iste-sorgulama-ekrani-p390346",
+  "raw_title": "2026-ALES/3 sonuçları açıklandı! İşte sorgulama ekranı",
+  "published": "2026-12-17T07:07:48+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "kpss-merkezi-atama-nitelik-kodlari-son-durum-ve-sorgulama-sureci",
+  "title": "KPSS merkezi atama nitelik kodları son durum ve sorgulama süreci",
+  "summary": "ÖSYM tarafından yayımlanacak KPSS-2026/2 merkezi yerleştirme tercih kılavuzu için geri sayım sürerken, memur adayları kadroların karşısında yer alan özel şartları araştırmaya başladı. Ancak ÖSYM sistemindeki temel mezuniyet ve sertifika kodlarının karşılıkları sabit olarak uygulanıyor.",
+  "body": [
+   "Kılavuz henüz erişime açılmasa da ÖSYM'nin merkezi yerleştirmelerde kullandığı standart nitelik kodları her dönem aynı anlamı taşıyor. KPSS-2026/2 tercih kılavuzu ÖSYM tarafından henüz yayımlanmadı.",
+   "Kılavuz erişime açıldığında, hangi kurumun hangi unvan için hangi özel şartları (nitelik kodlarını) aradığı Tablo-1 (Ortaöğretim), Tablo-2 (Ön Lisans) ve Tablo-3 (Lisans) listelerinde ilan edilecek. Bölüm ayrımı olmaksızın genel memur, hizmetli veya şoför gibi kadrolara başvurmak isteyen adayların en çok araştırdığı \"düz memurluk\" kodlarının anlamları şu şekildedir: 2001 Nitelik Kodu (Ortaöğretim): Herhangi bir ortaöğretim (lise ve dengi okul) kurumundan mezun olmak şartını ifade eder.",
+   "KPSS P94 puanı olan tüm lise mezunları bu kodu tercih edebilir. 3001 Nitelik Kodu (Ön Lisans): Herhangi bir ön lisans programından mezun olmak anlamına gelir.",
+   "Bölüm fark etmeksizin 2 yıllık üniversite mezunları KPSS P93 puanıyla bu kadrolara başvurabilir. 4001 Nitelik Kodu (Lisans): Herhangi bir lisans programından mezun olmak şartını taşır.",
+   "4 yıllık fakülte mezunu tüm adaylar, bölüm şartı aranmaksızın KPSS P3 puanıyla 4001 kodlu kadroları yazabilir. Özellikle Veri Hazırlama ve Kontrol İşletmeni (VHKİ) ve Bilgisayar İşletmeni kadrolarında sıkça karşılaşılan 6225 nitelik kodu, \"M.E.B.'den Onaylı Bilgisayar İşletmeni Sertifikası Sahibi Olmak\" anlamına gelir.",
+   "Milli Eğitim Bakanlığı (MEB) onaylı bilgisayar işletmenliği sertifikasına sahip olmak. Lise, ön lisans veya lisans öğrenimi sırasında zorunlu ya da seçmeli olarak bilgisayar dersi almış olmak ve bunu resmi transkript (not dökümü) ile belgeleyebilmek. (Transkriptinde bilgisayar dersi yer alan adayların ayrıca sertifika almasına gerek yoktur.) Diğer sık karşılaşılan ÖSYM nitelik kodları Kılavuz yayımlandığında adayların karşısına çıkacak diğer yaygın sabit kodlar ise şunlardır:."
+  ],
+  "category": "Sınavlar",
+  "tags": [
+   "ösym",
+   "kpss",
+   "mezun"
+  ],
+  "source": "Sözcü",
+  "source_url": "https://www.sozcu.com.tr/kpss-merkezi-atama-nitelik-kodlari-aciklandi-mi-2001-3001-4001-ve-6225-nitelik-kodu-nedir-kimler-p390331",
+  "raw_title": "KPSS merkezi atama nitelik kodları açıklandı mı? 2001, 3001, 4001 ve 6225 nitelik kodu nedir, kimler tercih yapabilir?",
+  "published": "2026-12-17T06:54:53+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "kpss-2026-2-tercihleri-son-durum-ve-sorgulama-sureci-tercih-kilavuzu-y",
+  "title": "KPSS 2026/2 tercihleri son durum ve sorgulama süreci, tercih kılavuzu yayımlandı mı",
+  "summary": "Tercih başvuruları, belirtilen tarihler arasında ÖSYM'nin Aday İşlemleri Sistemi (AİS) üzerinden T.C. kimlik numarası ve aday şifresi ile yapılacak. KPSS-2026/2 merkezi yerleştirme tercih kılavuzu henüz erişime açılmadı.",
+  "body": [
+   "Kamu kurum ve kuruluşlarında memur olarak görev almak isteyen adayların beklediği KPSS 2026/2 merkezi yerleştirme süreci için bekleyiş sürüyor. ÖSYM tarafından açıklanan 2026 yılı sınav ve yerleştirme takvimine göre, yılın ikinci merkezi atama tercihleri 17-24 Aralık 2026 tarihleri arasında alınacak.",
+   "6 Eylül'de Genel Yetenek-Genel Kültür, 12-13 Eylül'de ise Alan Bilgisi oturumları tamamlanan ve sonuçları 7 Ekim 2026'da açıklanan KPSS Lisans puanıyla kamuya yerleşmek isteyen adaylar, işlemlerini elektronik ortamda gerçekleştirecek. ÖSYM tarafından yayımlanacak kılavuzla birlikte; alım yapacak kamu kurumları, kadro ve pozisyon sayıları, mezuniyet şartları ile özel nitelik kodları netlik kazanacak."
+  ],
+  "category": "Sınavlar",
+  "tags": [
+   "ösym",
+   "kpss",
+   "mezun"
+  ],
+  "source": "Sözcü",
+  "source_url": "https://www.sozcu.com.tr/kpss-2026-2-tercihleri-basladi-mi-tercih-kilavuzu-yayimlandi-mi-osym-kpss-2026-2-merkezi-atama-p390298",
+  "raw_title": "KPSS 2026/2 tercihleri başladı mı, tercih kılavuzu yayımlandı mı? ÖSYM KPSS 2026/2 merkezi atama tercih ekranı",
+  "published": "2026-12-17T05:50:00+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "kpss-2026-2-merkezi-yerlestirme-tercih-kilavuzu-ve-basvuru-sartlari",
+  "title": "KPSS 2026/2 merkezi yerleştirme tercih kılavuzu ve başvuru şartları",
+  "summary": "Sertifika, yabancı dil puanı, sürücü belgesi veya yaş gibi kadrolara özel aranan ek koşullar. Adaylar, tercih işlemlerini kılavuzda belirtilen tarihler içerisinde tamamen elektronik ortamda tamamlayacak.",
+  "body": [
+   "Kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleşmek isteyen adayların beklediği KPSS-2026/2 merkezi yerleştirme işlemleri aralık ayında yapılacak. ÖSYM tarafından yayımlanacak tercih kılavuzu ile birlikte; kurum bazında kontenjanlar, özel nitelik kodları ve başvuru koşulları netleşecek.",
+   "Merkezi yerleştirme sürecinin temel rehberi olan KPSS-2026/2 tercih kılavuzu yayımlandığında adaylar şu bilgilere doğrudan ulaşabilecek: Kadro ve Kontenjanlar: Hangi kamu kurumunun hangi unvan ve şehirde kaç personel alacağı. Ortaöğretim, ön lisans ve lisans düzeyinde tercih yapılabilecek bölümler.",
+   "ÖSYM'nin Aday İşlemleri Sistemi (AİS) ekranına T.C. kimlik numarası ve aday şifresi (veya e-Devlet şifresi) ile giriş yapılır. Kılavuzdaki nitelik kodları incelenerek mezuniyet ve şartlara uygun kadro kodları belirlenir.",
+   "Seçilen kadro kodları sistemdeki tercih listesine sırasıyla eklenerek onaylanır. Kılavuzda belirtilen tercih ücretinin anlaşmalı bankalar veya ÖSYM ödeme sistemi üzerinden yatırılmasıyla işlem tamamlanır."
+  ],
+  "category": "Sınavlar",
+  "tags": [
+   "ösym",
+   "kpss",
+   "mezun"
+  ],
+  "source": "Sözcü",
+  "source_url": "https://www.sozcu.com.tr/kpss-2026-2-merkezi-yerlestirme-tercih-kilavuzu-ve-basvuru-sartlari-osym-kpss-tercihleri-nasil-p390304",
+  "raw_title": "KPSS 2026/2 merkezi yerleştirme tercih kılavuzu ve başvuru şartları! ÖSYM KPSS tercihleri nasıl yapılır?",
+  "published": "2026-12-17T05:33:07+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "kyk-odemelerine-yeni-yil-zammi-geliyor",
+  "title": "KYK ödemelerine yeni yıl zammı geliyor",
+  "summary": "Bütçe görüşmelerinde üniversite öğrencilerine yönelik açıklamalarda bulunan Gençlik ve Spor Bakanı Osman Aşkın Bak, 2027 yılında KYK burs ve öğrenim kredisi tutarlarının artırılacağını duyurdu.",
+  "body": [
+   "GENÇLİK ve Spor Bakanlığı ile Adalet Bakanlığının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi. TUTARLAR AÇIKLANMADI GENÇLİK ve Spor Bakanı Osman Aşkın Bak, Genel Kurulda yaptığı sunumda üniversite öğrencilerine sağlanan burs ve öğrenim kredisi desteklerine ilişkin güncel verileri paylaştı.",
+   "2026-2027 eğitim öğretim yılında yurt başvurusunda bulunan 313 bin 926 öğrencinin 301 bin 677'sinin yurtlara yerleştirildiğini belirten Bak, yerleştirme oranının yüzde 97 olduğunu açıkladı. 2027 yılına ilişkin öğrencilere müjde veren Bakan Bak, '2027 yılı için burs ve öğrenim kredisi rakamlarında artış sağlayacağız' dedi.",
+   "Bakan Osman Aşkın Bak'ın açıklaması, 2027 yılında KYK burs ve öğrenim kredilerine artış yapılacağını kesinleştirirken, zam oranı ve yeni ödeme tutarları henüz açıklanmadı. Yeni rakamların açıklanmasıyla birlikte lisans, yüksek lisans ve doktora öğrencilerine ödenecek aylık destek tutarlarının da netleşmesi bekleniyor."
+  ],
+  "category": "KYK & Yurtlar",
+  "tags": [
+   "kyk",
+   "burs",
+   "yurt",
+   "yüksek-lisans"
+  ],
+  "source": "Yeni Asır",
+  "source_url": "https://www.yeniasir.com.tr/ekonomi/2026/12/17/kyk-odemelerine-yeni-yil-zammi-geliyor",
+  "raw_title": "KYK ödemelerine yeni yıl zammı geliyor",
+  "published": "2026-12-17T03:50:21+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
+  "slug": "yozgat-bozok-universitesine-3-doktora-bursu-kontenjani-ayrildi",
+  "title": "Yozgat Bozok Üniversitesine 3 doktora bursu kontenjanı ayrıldı",
+  "summary": "Üniversite öğrencilerine yönelik burs ve eğitim desteği sürecinde başvuru ile değerlendirme takvimi kurumun resmî duyuru ekranı üzerinden yürütülüyor. Adayların başvuru aşamasında öğrenim durumu, başarı şartı ve gelir beyanı bilgilerini eksiksiz ve doğru şekilde girmesi gerekiyor.",
+  "body": [
+   "Değerlendirme işlemlerinin tamamlanmasının ardından sonuç açıklamaları, belge teslimi ve aylık ödeme takvimi ilgili kurumun resmî internet sayfası üzerinden duyuruluyor."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "yüksek-lisans"
+  ],
+  "source": "Merhaba Yozgat Gazetesi",
+  "source_url": "https://merhabayozgat.com/haber/29344685/yozgat-bozok-universitesine-3-doktora-bursu-kontenjani-ayrildi",
+  "raw_title": "Yozgat Bozok Üniversitesine 3 doktora bursu kontenjanı ayrıldı",
+  "published": "2026-12-16T22:00:00+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
   "ai": false
  },
  {
@@ -443,7 +598,7 @@
   "source_url": "https://www.cnnturk.com/egitim/yurt-disinda-gorevlendirilecek-ogretmenlik-sinavi-basvurulari-ne-zaman-432-ogretmen-ve-30-okutman-gorevlisi-kontenjan-dagilimi-3505921",
   "raw_title": "Yurt dışında görevlendirilecek öğretmenlik sınavı başvuruları ne zaman? 432 öğretmen ve 30 okutman görevlisi kontenjan dağılımı!",
   "published": "2026-12-15T07:50:37+00:00",
-  "added": "2026-12-17T01:13:56.123440+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
   "ai": false
  },
  {
@@ -805,6 +960,30 @@
   "ai": false
  },
  {
+  "slug": "ogrencilere-ayda-7-000-tl-burs-veriliyor-basvuruda-son-2-gun",
+  "title": "Öğrencilere ayda 7.000 TL burs veriliyor: Başvuruda son 2 gün",
+  "summary": "Aylık 7.000 TL olarak belirlenen ve toplam 9 ay süresince ödenecek olan karşılıksız burs desteği için aranan şartlar ve adım adım başvurular büyük önem kazanmıştır. Vakıf tarafından açıklanan resmi duyurulara göre; üniversitelerin örgün lisans programlarında okuyan öğrencilere aylık 7.000 TL tutarında nakdi eğitim desteği sunulacak.",
+  "body": [
+   "Üniversite eğitimine devam eden öğrencilerin artan yaşam ve eğitim maliyetlerine destek olmak şartıyla Çanakkale Eğitim Vakfı, 2027 dönemi lisans bursu başvurularını almaya başladı. Karşılıksız (geri ödemesiz) olarak sunulan bu destek, 9 ay süresince düzenli bir şekilde öğrencilerin hesaplarına yatırılacak.",
+   "Böylece burs almaya hak kazanan bir lisans öğrencisi, dönem boyunca toplamda 63.000 TL eğitim desteğinden yararlanacak. 29 Ekim’de başlayan başvuru sürecinde artık son günlere girildi.",
+   "Başvuru yapmak isteyen adayların 15 Aralık 2026 tarihine kadar başvurularını tamamlamaları gerekmektedir. Son Başvuru Tarihi: 15 Aralık 2026 Değerlendirme ve Sonuç Açıklama Tarihi: 30 Aralık 2026 İlk Burs Ödeme (Başlangıç) Tarihi: 1 Ocak 2027.",
+   "Çanakkale Eğitim Vakfı Lisans Bursu'ndan yararlanabilmek için adayların vakfın burs yönergesinde belirtilen temel kriterleri taşıması gerekmektedir. Başvuru yapacak öğrencilerde aranan başlıca şartlar şöyledir:.",
+   "Başvuru tarihi itibarıyla 25 yaşını doldurmamış olmak. Üniversitelerin örgün lisans programlarında kayıtlı aktif öğrenci olmak (Açıköğretim ve uzaktan eğitim programları kapsam dışındadır).",
+   "Maddi desteğe ihtiyaç duymak ve vakfın belirlediği akademik başarı şartlarını sağlamak. Adaylar başvurularını 15 Aralık 2026 tarihine kadar Çanakkale Eğitim Vakfı'nın resmi web sayfasından çevrim içi (online) başvuru formunu doldurarak ya da vakıf merkezinden temin edilecek formu tamamlayarak gerçekleştirebilirler."
+  ],
+  "category": "Burslar",
+  "tags": [
+   "burs",
+   "aöf"
+  ],
+  "source": "TRHaber",
+  "source_url": "https://www.trhaber.com.tr/gundem/ogrencilere-ayda-7000-tl-burs-veriliyor-basvuruda-son-2-gun-h1000990.html",
+  "raw_title": "Öğrencilere ayda 7.000 TL burs veriliyor! Başvuruda son 2 gün",
+  "published": "2026-12-13T13:44:00+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
+  "ai": false
+ },
+ {
   "slug": "13-yasindaki-ege-olimpiyatlarda-dunya-birincisi-oldu-kendi-formulunu-g",
   "title": "13 yaşındaki Ege olimpiyatlarda dünya birincisi oldu, kendi formülünü geliştirdi",
   "summary": "İzmir'in Gaziemir ilçesindeki Bilim ve Sanat Merkezi'nde (BİLSEM) okuyan 13 yaşındaki Ege Özbay, Akdeniz Üniversitesi Matematik Olimpiyatları'nda Türkiye birincisi, Amerikan Matematik Olimpiyatları'nda ise dünya birincisi oldu.",
@@ -824,7 +1003,7 @@
   "source_url": "https://www.trthaber.com/haber/egitim/13-yasindaki-ege-olimpiyatlarda-dunya-birincisi-oldu-kendi-formulunu-gelistirdi-966417.html",
   "raw_title": "13 yaşındaki Ege olimpiyatlarda dünya birincisi oldu, kendi formülünü geliştirdi",
   "published": "2026-12-13T12:28:00+00:00",
-  "added": "2026-12-17T01:13:56.123440+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
   "ai": false
  },
  {
@@ -2075,7 +2254,7 @@
   "source_url": "https://www.hurriyet.com.tr/egitim/turk-dunyasinda-ortak-yuksekogretim-icin-dort-oneri-43405104",
   "raw_title": "Türk dünyasında ortak yükseköğretim için dört öneri",
   "published": "2026-12-07T13:11:49+00:00",
-  "added": "2026-12-17T01:13:56.123440+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
   "ai": false
  },
  {
@@ -2425,7 +2604,7 @@
   "source_url": "https://www.cnnturk.com/egitim/aof-saat-kacta-basliyor-ve-bitiyor-sinav-giris-belgesi-nereden-alinir-5-6-aralik-aof-sinavlari-detaylari-3502004",
   "raw_title": "AÖF SAAT KAÇTA BAŞLIYOR VE BİTİYOR? Sınav giriş belgesi nereden alınır? 5-6 Aralık AÖF sınavları detayları",
   "published": "2026-12-05T08:51:13+00:00",
-  "added": "2026-12-17T01:13:56.123440+00:00",
+  "added": "2026-12-17T11:08:04.007302+00:00",
   "ai": false
  },
  {
